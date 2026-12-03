@@ -37,6 +37,8 @@ const SCHEMAS = {
   // Trustlocal.de (feeds/de/tips-de/): zelfde 50 velden, Brevo-alias tip_feed_de
   'tips-de': 'email-feed.schema.json',
   reactivation: 'reactivation-feed.schema.json',
+  // Trustlocal.be (feeds/be-nl/reactivation-be/): zelfde 47 velden, Brevo-alias reactivation_feed_be
+  'reactivation-be': 'reactivation-feed.schema.json',
   'cross-sell': 'cross-sell-feed.schema.json',
   'cross-sell-reminder': 'cross-sell-reminder-feed.schema.json',
   // Trustlocal.be (feeds/be-nl/cross-sell-be/): zelfde 50 velden, Brevo-alias cross_sell_feed_be

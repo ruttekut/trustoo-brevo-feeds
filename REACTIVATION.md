@@ -158,3 +158,13 @@ npm run validate
 
 Het script schrijft alle rijen weg, maakt de aliassen en `default.json` aan en meldt welke
 bestaande feeds niet in de tabel stonden.
+
+## Trustlocal.be (België), d90 in de BE-inactieve flow (#224)
+
+- Feeds: `feeds/be-nl/reactivation-be/<slug>.json` (50 BE-diensten; begrafenisondernemer bewust niet), zelfde 47-veldenschema als NL.
+- Alle copy staat in `scripts/build-reactivation-be.py`. Opnieuw bouwen: `python scripts/build-reactivation-be.py && npm run validate`.
+- u-vorm, "professionals", "reviews", "opdracht"; links naar `trustlocal.be/belgie/<slug>/`, `utm_campaign=be_reactivatie_<slug>_mail1`.
+- Herobeeld en de drie dienstkaarten komen uit de BE cross-sellfeed van dezelfde dienst (kaart 1 t/m 3); reisbureau heeft eigen kaarten (fotograaf, personal trainer, schoonmaakbedrijf).
+- Brevo-datafeed: naam `Reactivation feed BE` (alias **`reactivation_feed_be`**), URL
+  `https://ruttekut.github.io/trustoo-brevo-feeds/feeds/be-nl/reactivation-be/{{ contact.LAST_REQUEST_SERVICE_URL }}.json`.
+  Subject = `{{ feed.reactivation_feed_be.subject_line }}`, preview text = `{{ feed.reactivation_feed_be.preheader }}`.
